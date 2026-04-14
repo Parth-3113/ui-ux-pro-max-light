@@ -1,0 +1,21 @@
+{
+  "name": "ui-ux-pro-max-light",
+  "version": "1.0.0",
+  "description": "Lightweight UI/UX design skill for Claude Code. ~70% fewer tokens than the original. Optimized for React Native, Flutter, React, HTML+Tailwind, and Shopify. Light-mode first, Stripe/Linear/Notion inspired.",
+  "author": "parthbhalani",
+  "license": "MIT",
+  "based_on": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "stacks": [
+    "react-native",
+    "flutter",
+    "react",
+    "nextjs",
+    "html-tailwind",
+    "shopify"
+  ],
+  "design_philosophy": "light-first",
+  "default_background": "#FFFFFF",
+  "default_font": "Inter",
+  "token_savings": "~70% vs original",
+  "skill_path": ".claude/skills/ui-ux-pro-max-light/SKILL.md"
+}
