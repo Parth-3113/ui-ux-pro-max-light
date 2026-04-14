@@ -149,7 +149,7 @@ Light Version:  "Build a landing page"
 
 - Original skill: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — fantastic work, go star it
 - Design references: Stripe, Linear, Notion, Apple HIG, Material Design 3
-- Fork maintained by: [@parthbhalani](https://github.com/parthbhalani)
+- Fork maintained by: [@Parth-3113]
 
 ---
 
